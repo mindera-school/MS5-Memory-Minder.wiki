@@ -19,3 +19,6 @@
 - Quit game to restart a new game;
 - Language selection;
 - Vibrations (for example, if it's found matching cards), (this only works on mobile devices);
+- Local Multiplayer option;
+  - PvP;
+  - PvComputer;
