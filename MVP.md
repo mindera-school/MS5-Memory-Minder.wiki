@@ -8,6 +8,7 @@
 - The game will end when all the pairs of cards have been matched;
 - The player's score will be displayed at the end of the game;
 - Animations;
+- Responsive;
 
 ## Nice To Have
 
