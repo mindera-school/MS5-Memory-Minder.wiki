@@ -1,1 +1,1 @@
-Welcome to the estagiario-gabriel-jogo wiki!
+Welcome to the Memory Minder wiki!
