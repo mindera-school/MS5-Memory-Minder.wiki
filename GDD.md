@@ -22,10 +22,13 @@ Uma breve descrição do jogo, incluindo o gênero, o público-alvo e a premissa
 
 - Uma descrição dos recursos técnicos necessários para criar o jogo, linguagem de programação e outros requisitos técnicos importantes.
 
+## Inspirações
+
+- https://jsfiddle.net/201flaviosilva/L0e4v5dg/show
+
 ## Detalhes
 | Plataforma | - |
 | Número de Jogadores | - |
 | Data de Lançamento | - |
-
 
 
