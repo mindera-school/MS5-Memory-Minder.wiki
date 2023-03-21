@@ -25,6 +25,8 @@ Uma breve descrição do jogo, incluindo o gênero, o público-alvo e a premissa
 ## Inspirações
 
 - https://jsfiddle.net/201flaviosilva/L0e4v5dg/show
+- https://interaminense.dev/memory-game-js/
+- https://harshalparmar.github.io/flipcard-memory-game/
 
 ## Detalhes
 | Plataforma | - |
