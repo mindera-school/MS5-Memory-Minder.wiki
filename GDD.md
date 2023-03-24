@@ -29,6 +29,9 @@ Uma breve descrição do jogo, incluindo o gênero, o público-alvo e a premissa
 - https://harshalparmar.github.io/flipcard-memory-game/
 
 ## Detalhes
+
+| Name | Value |
+| --- | --- |
 | Plataforma | - |
 | Número de Jogadores | - |
 | Data de Lançamento | - |
