@@ -1,27 +1,26 @@
 (Isto é um exemplo de um GDD (Game design document) muito básico, adpta para as tuas necessidades)
 
-# Título do Jogo
+# Jogo da Memória
 
 ## Resumo
 
-Uma breve descrição do jogo, incluindo o gênero, o público-alvo e a premissa.
+é um jogo de cartas, em que é preciso encontrar uma carta igual a carta q levantaste, é um jogo mental para todas as idades, desenvolve capacidades mentais.
 
 ## Mecânicas
 
-- Uma lista de mecânicas de jogo, incluindo controles, movimento, interação com objetos e outros sistemas importantes.
+- clicar em cima da carta/botão para ser exibido uma figura da mindera, e se não encontrares em seguida uma carta igual, as duas voltam a ficar enixibidas, se forem cartas iguais as cartas ficam com a figurinha exibida.
 
 ## Objetivos
 
-- Uma descrição clara dos objetivos do jogo, incluindo metas de curto e longo prazo, bem como possíveis modos de jogo.
+-  Encontrar uma carta//botão igual
 
 ## Arte e Design
 
-- Uma visão geral do estilo de arte e design do jogo, incluindo paleta de cores, UI e outros elementos visuais importantes.
+-  Cores chamativas, elementos: cartões//botões;
 
 ## Tecnologia
 
-- Uma descrição dos recursos técnicos necessários para criar o jogo, linguagem de programação e outros requisitos técnicos importantes.
-
+- Irá conter html, javascript e css
 ## Inspirações
 
 - https://jsfiddle.net/201flaviosilva/L0e4v5dg/show
@@ -31,9 +30,9 @@ Uma breve descrição do jogo, incluindo o gênero, o público-alvo e a premissa
 ## Detalhes
 
 | Name | Value |
-| --- | --- |
-| Plataforma | - |
-| Número de Jogadores | - |
-| Data de Lançamento | - |
+| Jogo do Galo | indefinido |
+| Plataforma | WEB |
+| Número de Jogadores | 1 |
+| Data de Lançamento | 31 de março |
 
 
