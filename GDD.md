@@ -1,38 +1,205 @@
-(Isto é um exemplo de um GDD (Game design document) muito básico, adpta para as tuas necessidades)
+(This is an example of a very basic GDD (Game design document), adaptable to your needs)
 
-# Jogo da Memória
+# Memory game
 
-## Resumo
+## Summary
 
-é um jogo de cartas, em que é preciso encontrar uma carta igual a carta q levantaste, é um jogo mental para todas as idades, desenvolve capacidades mentais.
+it's a card game, in which you have to find a card equal to the card you picked up, it's a mental game for all ages, it develops mental abilities.
 
-## Mecânicas
+## Mechanics
 
-- clicar em cima da carta/botão para ser exibido uma figura da mindera, e se não encontrares em seguida uma carta igual, as duas voltam a ficar enixibidas, se forem cartas iguais as cartas ficam com a figurinha exibida.
+- click on the card/button to display a picture of the mindera, and if you don't find a matching card then the two are displayed again, if they are the same cards the cards keep the picture displayed.
 
-## Objetivos
+## Goals
 
--  Encontrar uma carta//botão igual
+- Find a card // the same button
 
-## Arte e Design
+## Art and Design
 
--  Cores chamativas, elementos: cartões//botões;
+- Flashy colors, elements: cards//buttons;
 
-## Tecnologia
+## Technology
 
-- Irá conter html, javascript e css
-## Inspirações
+- Will contain html, javascript and css
+## Inspirations
 
 - https://jsfiddle.net/201flaviosilva/L0e4v5dg/show
 - https://interaminense.dev/memory-game-js/
 - https://harshalparmar.github.io/flipcard-memory-game/
 
-## Detalhes
+## Details
 
 | Name | Value |
-| Jogo do Galo | indefinido |
-| Plataforma | WEB |
-| Número de Jogadores | 1 |
-| Data de Lançamento | 31 de março |
+| Game of the Cock | undefined |
+| Platform | WEB |
+| Number of Players | 1 |
+| Release Date | March 31 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
